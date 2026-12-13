@@ -1,9 +1,9 @@
 {
-  "input_total": 8900,
+  "input_total": 8891,
   "bad_url_removed": 1217,
-  "after_url_dedup": 7263,
-  "output_total": 5857,
-  "slim_total": 916,
+  "after_url_dedup": 7253,
+  "output_total": 5799,
+  "slim_total": 915,
   "tvb_count": 46,
   "tvb_channels": [
     "华丽翡翠台[Juli]",
@@ -53,7 +53,7 @@
     "無綫新聞台[裤佬]",
     "無綫新聞台「Relay」[YanG]"
   ],
-  "sports_count": 61,
+  "sports_count": 54,
   "sports_channels": [
     "广东体育[Juli]",
     "广东体育（备用）[suxuang]",
@@ -90,17 +90,10 @@
     "劲爆体育[suxuang]",
     "劲爆体育（备用）[suxuang]",
     "北京体育休闲[裤佬]",
-    "土女篮 伊斯坦布尔青年体育女篮 vs 伯塔斯女篮 - 原声27[裤佬]",
-    "土女篮 伊斯坦布尔青年体育女篮 vs 伯塔斯女篮 - 直播59[裤佬]",
-    "土甲 克斯欧仁古库 vs 马丁1969体育 - 原声11[裤佬]",
-    "土甲 克斯欧仁古库 vs 马丁1969体育 - 直播6[裤佬]",
-    "土超 埃尔祖鲁姆体育 vs 卡斯帕萨 - 原声2[裤佬]",
-    "土超 埃尔祖鲁姆体育 vs 卡斯帕萨 - 直播5[裤佬]",
     "天津体育[裤佬]",
     "天津体育（备用）[lilei6900s]",
     "安徽综艺体育[suxuang]",
     "安徽综艺体育（备用）[裤佬]",
-    "山东体育[itvlist]",
     "山东体育休闲[裤佬]",
     "江苏体育休闲[suxuang]",
     "澳门体育[Juli]",
@@ -120,12 +113,12 @@
   "per_source": {
     "Juli (https://cdn.qd.je/live.m3u)": 106,
     "suxuang (https://bit.ly/suxuang-v4)": 1212,
-    "裤佬 (https://iptv.445569.xyz/live.m3u)": 2648,
+    "裤佬 (https://iptv.445569.xyz/live.m3u)": 2564,
     "lilei6900s (https://cdn.jsdelivr.net/gh/lilei6900s/iptv@main/iptv.m3u)": 598,
     "weizhi (https://gh-proxy.com/https://raw.githubusercontent.com/tmxk2021/CF-IPTV/refs/heads/main/mytv.m3u)": 1282,
     "APTV (https://bit.ly/iptv-aptv)": 119,
     "YanG (https://iptv.yang-1989.xyz/playlist.m3u)": 128,
-    "itvlist (https://bit.ly/itvlist)": 544,
+    "itvlist (https://bit.ly/itvlist)": 619,
     "FMM (https://live.fanmingming.com/tv/m3u/ipv6.m3u)": 82,
     "Free-TV (https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8)": 2181
   }
