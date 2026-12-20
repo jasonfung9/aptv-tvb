@@ -101,7 +101,7 @@ https://iptv.yang-1989.xyz/cn/gqyvzm.m3u8
 http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226469/1.m3u8?
 #EXTINF:-1 tvg-name="CCTV5" group-title="02 体育",CCTV5[Juli]
 http://cdn5.163189.xyz/163189/cctv5
-#EXTINF:-1 tvg-name="CCTV5测试" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV5测试.png" group-title="02 体育" response-time="47ms",CCTV5测试[itvlist]
+#EXTINF:-1 tvg-name="CCTV5测试" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV5测试.png" group-title="02 体育" response-time="48ms",CCTV5测试[itvlist]
 http://120.198.95.220:9901/tsfile/live/1074_1.m3u8?key=txiptv&playlive=1&down=1
 #EXTINF:-1 tvg-name="CCTV5" group-title="02 体育",CCTV5（备用）[Juli]
 http://cdn5.163189.xyz/163189/cctv5-2
@@ -113,12 +113,18 @@ http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221
 http://cdn5.163189.xyz/163189/cctv5p
 #EXTINF:-1 tvg-name="CCTV5+" group-title="02 体育",CCTV5+（备用）[Juli]
 http://cdn5.163189.xyz/163189/cctv5p-2
-#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/basketball/team/bb74fba11a7df0b4b1b98f102e938645.png" group-title="02 体育",12-19 18:00 土篮超 科尔菲兹 vs 布尔萨体育 (80-78) - 高清回放1[裤佬]
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/40f66b305001834832965694378/playlist_eof.m3u8?t=6b26e692&us=7d33c8795d&sign=802e9ce8435f3a27cdf1f84e79080934
-#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/e75f8b4e1baab3060dbe5ba983a3b49c.png" group-title="02 体育",12-19 18:30 土超 科尼亚 vs 埃于普体育 (1-0) - 高清回放1[裤佬]
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/3a59e4e75001834832792873336/playlist_eof.m3u8?t=6b26e628&us=47b5d27661&sign=6595b96148446b15f8fa3354c586f64c
-#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/basketball/team/41bf0bd4a8679c19943765573c554df0.png" group-title="02 体育",12-19 20:30 土篮超 国家体育 vs 皮纳尔 (78-67) - 高清回放1[裤佬]
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/4fb8d6c05001834832989795998/playlist_eof.m3u8?t=6b26e621&us=44b8523552&sign=1a5b31c1812bd59c77ba14f50a122187
+#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/basketball/team/e52f6ac53681289c91703501a960cb3c.png" group-title="02 体育",NBA 开拓者 vs 黄蜂 - 原声4[裤佬]
+https://pul-tenm.gkykp.com/live/hd-en-2-3931838.m3u8?txSecret=70e65afe624bf7e1bd11162fa0a1b072&txTime=6B287128
+#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/basketball/team/e52f6ac53681289c91703501a960cb3c.png" group-title="02 体育",NBA 开拓者 vs 黄蜂 - 直播3[裤佬]
+https://hello.ooo0ooo.top/live/3931838.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/basketball/team/e52f6ac53681289c91703501a960cb3c.png" group-title="02 体育",NBA 开拓者 vs 黄蜂 - 高清3[裤佬]
+https://hello.ooo0ooo.top/play/3931838.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/basketball/team/4e67b14905a05af9e1bd04406bf8690f.png" group-title="02 体育",NBA 魔术 vs 老鹰 - 原声17[裤佬]
+https://pul-tenm.gkykp.com/live/hd-en-2-3931839.m3u8?txSecret=21aee3644abe0d97f003676f03fc3539&txTime=6B287128
+#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/basketball/team/4e67b14905a05af9e1bd04406bf8690f.png" group-title="02 体育",NBA 魔术 vs 老鹰 - 直播4[裤佬]
+https://hello.ooo0ooo.top/live/3931839.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/basketball/team/4e67b14905a05af9e1bd04406bf8690f.png" group-title="02 体育",NBA 魔术 vs 老鹰 - 高清4[裤佬]
+https://hello.ooo0ooo.top/play/3931839.m3u8
 #EXTINF:-1 tvg-id="BRTV体育休闲" tvg-name="北京体育休闲" tvg-logo="https://live.fanmingming.cn/tv/北京体育休闲.png" group-title="02 体育",BRTV体育休闲[suxuang]
 http://smjdenny.eu.org:35455/bptv/10000100000000050000000003870779.m3u8
 #EXTINF:-1 tvg-name="ELEVEN体育1" tvg-logo="https://gitee.com/suxuang/TVlogo/raw/main/img/ELTA4.png" group-title="02 体育",ELEVEN体育1[suxuang]
@@ -143,10 +149,14 @@ https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-a
 https://amg19223-amg19223c2-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c2-amgplt0351/playlist.m3u8
 #EXTINF:-1 tvg-id="爱体育" tvg-name="爱体育" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/IHOT爱体育.png" group-title="02 体育",iHOT 爱体育[suxuang]
 http://111.22.153.159:35455/itv/2000000004000000060.m3u8?cdn=hnbblive
+#EXTINF:-1 tvg-logo="https://live-cover.msstatic.com/huyalive/1199660762435-1199660762435-5862144387785424896-2399321648326-10057-A-0-1-imgplus/20261220082305.jpg" group-title="02 体育",云端体育 - 虎牙直播[裤佬]
+https://baheyi.pages.dev/huya/31189969
 #EXTINF:-1 tvg-name="五星体育" group-title="02 体育",五星体育[Juli]
 http://cdn5.163189.xyz/163189/wxty
 #EXTINF:-1 tvg-name="五星体育" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/五星体育.png" group-title="02 体育",五星体育（备用）[suxuang]
 https://zby.130519.xyz/PLTV/11/224/3221225732/index.m3u8
+#EXTINF:-1 tvg-logo="https://tx-live-cover.msstatic.com/huyalive/1199655312385-1199655312385-5838736601273860096-2399310748226-10057-A-0-1/20261220082302.jpg?sign=Wre9pxdPTE+b4jtgE1ef902IwbthPTEyNTM0OTg3MDEmYj1odXlhLXNjcmVlbnNob3RzLXJldmlldy0xMjUzNDk4NzAxJms9QUtJRFFpcTNSbEJtV0p6ZUxKTVZrMklWdVEybm1pY2RkRWdEJmU9MTgxMzI3ODE4MiZ0PTE3OTc3MjYxODImcj0xMjM0NTY3OCZmPS9odXlhbGl2ZS8xMTk5NjU1MzEyMzg1LTExOTk2NTUzMTIzODUtNTgzODczNjYwMTI3Mzg2MDA5Ni0yMzk5MzEwNzQ4MjI2LTEwMDU3LUEtMC0xLzIwMjYxMjIwMDgyMzAyLmpwZw==" group-title="02 体育",体育之星超哥 - 虎牙直播[裤佬]
+https://baheyi.pages.dev/huya/30814411
 #EXTINF:-1 tvg-name="陕西体育休闲" tvg-logo="https://gitee.com/suxuang/TVlogo/raw/main/img/Shanxi6.png" group-title="02 体育",体育休闲[suxuang]
 http://112.46.105.20:8009/hls/24/index.m3u8
 #EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/%E4%BD%93%E8%82%B2%E7%89%87%E7%B3%BB%E5%88%97.png" group-title="02 体育",体育片系列[裤佬]
@@ -163,12 +173,16 @@ http://107.150.60.122/live/tjtv5.m3u8
 http://112.30.194.221:20080/live/c41f112b83f644ddb082669501c8ecd3/hls.m3u8
 #EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/%E5%B1%B1%E4%B8%9C%E4%BD%93%E8%82%B2%E4%BC%91%E9%97%B2.png" group-title="02 体育",山东体育休闲[裤佬]
 http://144.123.165.186:9901/tsfile/live/1021_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-logo="https://live-cover.msstatic.com/huyalive/1199655523716-1199655523716-5839644261007491072-2399311170888-10057-A-0-1/20261220082259.jpg" group-title="02 体育",杨深体育 - 虎牙直播[裤佬]
+https://baheyi.pages.dev/huya/30826288
 #EXTINF:-1 tvg-id="JS05" tvg-name="江苏体育休闲" tvg-logo="https://gitee.com/suxuang/TVlogo/raw/main/img/Jiangsu5.png" group-title="02 体育",江苏体育休闲[suxuang]
 https://stream1.freetv.fun/af1087a1c24fff7af556ac8e6c5c623303d52966f67a998cefb52c17811b09a2.ctv
 #EXTINF:-1 tvg-name="澳视体育" group-title="02 体育",澳门体育[Juli]
 http://cdn5.163189.xyz/163189/amty
 #EXTINF:-1 tvg-name="澳门体育" tvg-logo="https://live.fanmingming.cn/tv/澳门体育.png" group-title="02 体育",澳门体育（备用）[suxuang]
 http://cdn6.163189.xyz/163189/amty
+#EXTINF:-1 tvg-logo="https://live-cover.msstatic.com/huyalive/1199657798559-1199657798559-5849414637296025600-2399315720574-10057-A-0-1-imgplus/20261220082316.jpg" group-title="02 体育",琳琳体育 - 虎牙直播[裤佬]
+https://baheyi.pages.dev/huya/30942606
 #EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/%E7%BA%AC%E6%9D%A5%E4%BD%93%E8%82%B2.png" group-title="02 体育",纬来体育[裤佬]
 http://ktpremium.world:2095/live/80996723/20332/877044.ts
 #EXTINF:-1 tvg-name="纬来体育台" group-title="02 体育",纬来体育台[Juli]
@@ -181,16 +195,16 @@ http://111.29.9.33:6610/000000001000/1000000004000007755/index.m3u8?channel-id=b
 http://dassby.qqff.top:99/live/辽宁体育/index.m3u8
 #EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/%E8%BE%BD%E5%AE%81%E4%BD%93%E8%82%B2.png" group-title="02 体育",辽宁体育（备用）[裤佬]
 http://120.76.248.139/live/bfgd/4200000611.m3u8
+#EXTINF:-1 tvg-logo="https://live-cover.msstatic.com/huyalive/1199658124865-1199658124865-5850816110894514176-2399316373186-10057-A-0-1-imgplus/20261220082316.jpg" group-title="02 体育",酒哥体育 - 虎牙直播[裤佬]
+https://baheyi.pages.dev/huya/30961028
 #EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/%E9%95%BF%E6%98%A5%E6%96%87%E6%97%85%E4%BD%93%E8%82%B2.png" group-title="02 体育",长春文旅体育[裤佬]
 https://p2hs.vzan.com/slowlive/899255696274582649/live.m3u8
+#EXTINF:-1 tvg-logo="https://live-cover.msstatic.com/huyalive/1753825805-1753825805-7532624475355873280-3507775066-10057-A-0-1-imgplus/20261220082302.jpg" group-title="02 体育",阿星体育 - 虎牙直播[裤佬]
+https://baheyi.pages.dev/huya/30819774
 #EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/%E9%99%95%E8%A5%BF%E4%BD%93%E8%82%B2.png" group-title="02 体育",陕西体育[裤佬]
 http://gxlive.snrtv.com/sx7-SD.m3u8
 #EXTINF:-1 tvg-name="陕西体育休闲" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/陕西体育休闲.png" group-title="02 体育",陕西体育休闲[lilei6900s]
 https://iptv.catvod.com/live.php?id=%E9%99%95%E8%A5%BF%E4%BD%93%E8%82%B2%E4%BC%91%E9%97%B2%E9%A2%91%E9%81%93&line=1
-#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/basketball/team/fb957ad093d309e8c337aeb83ebe7857.png" group-title="03 港澳台",12-19 17:00 澳NBL 东南墨尔本凤凰 vs 悉尼国王 (72-86) - 超清外语1[裤佬]
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/8b83b9e15001834832932239239/playlist_eof.m3u8?t=6b26e601&us=7da2cbaca8&sign=d19e9f1303f34b763c5fb3d5a3451feb
-#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/basketball/team/fb957ad093d309e8c337aeb83ebe7857.png" group-title="03 港澳台",12-19 17:00 澳NBL 东南墨尔本凤凰 vs 悉尼国王 (72-86) - 高清回放1[裤佬]
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/dc2e1e405001834832784346432/playlist_eof.m3u8?t=6b26e601&us=7da2cbaca8&sign=97a5e6c23be8648c2890d3d5fc74362c
 #EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/ABC%20Australia%20%E6%BE%B3%E6%B4%B2%E5%85%AC%E5%BB%A3%E9%A0%BB%E9%81%93.png" group-title="03 港澳台",ABC Australia 澳洲公廣頻道[裤佬]
 http://caonima.898757.xyz/l/ZaG98bPEexsuJuZRX3aNteaylWNP6rOdseyckOpl_TGnhMHdYPyspPlHnaGM3NtT/index.m3u8
 #EXTINF:-1 tvg-id="AM864" tvg-name="AM864" tvg-logo="https://iptv.yang-1989.xyz/logo/AM864.webp" group-title="03 港澳台",AM864「電台」[YanG]
@@ -1367,7 +1381,7 @@ http://cdn5.163189.xyz/163189/cctv8
 http://101.35.240.114:88/live.php?id=CCTV8
 #EXTINF:-1 tvg-name="CCTV9" group-title="04 央视",CCTV9[Juli]
 http://cdn5.163189.xyz/163189/cctv9
-#EXTINF:-1 tvg-name="CCTV9测试" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV9测试.png" group-title="04 央视" response-time="50ms",CCTV9测试[itvlist]
+#EXTINF:-1 tvg-name="CCTV9测试" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV9测试.png" group-title="04 央视" response-time="46ms",CCTV9测试[itvlist]
 http://120.198.95.220:9901/tsfile/live/1075_1.m3u8?key=txiptv&playlive=1&down=1
 #EXTINF:-1 tvg-id="CCTV9" tvg-name="CCTV9" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/CCTV9.png" group-title="04 央视",CCTV9（备用）[suxuang]
 http://148.135.93.213/live.php?id=CCTV9
@@ -1375,11 +1389,11 @@ http://148.135.93.213/live.php?id=CCTV9
 http://t.061899.xyz/tl/tl.php?id=zxs
 #EXTINF:-1 tvg-name="CCTV发现之旅" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/CCTV发现之旅.png" group-title="04 央视",CCTV发现之旅[suxuang]
 http://t.061899.xyz/tl/tl.php?id=fxzl
-#EXTINF:-1 tvg-name="CCTV少儿" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV少儿.png" group-title="04 央视" response-time="39ms",CCTV少儿[itvlist]
+#EXTINF:-1 tvg-name="CCTV少儿" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV少儿.png" group-title="04 央视" response-time="42ms",CCTV少儿[itvlist]
 http://112.99.193.34:9901/tsfile/live/1024_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="CCTV老故事" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/CCTV老故事.png" group-title="04 央视",CCTV老故事[suxuang]
 http://t.061899.xyz/tl/tl.php?id=lgs
-#EXTINF:-1 tvg-name="CCTV音乐" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV音乐.png" group-title="04 央视" response-time="45ms",CCTV音乐[itvlist]
+#EXTINF:-1 tvg-name="CCTV音乐" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV音乐.png" group-title="04 央视" response-time="39ms",CCTV音乐[itvlist]
 http://112.99.193.34:9901/tsfile/live/1020_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="CETV1" tvg-name="CETV1" tvg-logo="https://live.fanmingming.cn/tv/CETV1.png" group-title="04 央视",CETV-1 综合教育[suxuang]
 http://www.lizhinas.top:1009/rtp/239.252.220.198:5140
@@ -1551,8 +1565,8 @@ http://nn.7x9d.cn/地方台8563/海南.php?id=ssws
 https://hainaniptv.pages.dev/play?id=5
 #EXTINF:-1 tvg-name="上海卫视" tvg-logo="https://live.fanmingming.cn/tv/上海卫视.png" group-title="05 卫视",上海卫视[suxuang]
 http://112.27.235.94:8000/hls/28/index.m3u8
-#EXTINF:-1 tvg-name="上海卫视" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/上海卫视.png" group-title="05 卫视" response-time="56ms",上海卫视（备用）[itvlist]
-http://36.136.38.87:9901/tsfile/live/0107_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="上海卫视" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/上海卫视.png" group-title="05 卫视" response-time="31ms",上海卫视（备用）[itvlist]
+http://125.43.244.220:9901/tsfile/live/1036_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="东方卫视" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/东方卫视4K.png" http-user-agent="aliplayer" group-title="05 卫视",东方卫视4K[suxuang]
 http://bp-resource-dfl.bestv.cn/148/3/video.m3u8
 #EXTINF:-1 tvg-id="东方卫视4K" tvg-name="东方卫视" http-user-agent="aliplayer" group-title="05 卫视",东方卫视4K（备用）[APTV]
@@ -1611,7 +1625,7 @@ http://111.59.24.227:8181/tsfile/live/1035_1.m3u8?key=txiptv&playlive=1&authid=0
 http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=FifastbLive&Contentid=5000000006000022124&livemode=1&stbId=yu&mode=1&$2M
 #EXTINF:-1 tvg-id="安徽卫视" tvg-name="安徽卫视" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/安徽卫视.png" http-user-agent="iPhone" http-referer="https://www.ahtv.cn/" group-title="05 卫视",安徽卫视（备用）[suxuang]
 http://101.35.240.114:88/live.php?id=安徽卫视
-#EXTINF:-1 tvg-name="少儿卫视" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/少儿卫视.png" group-title="05 卫视" response-time="49ms",少儿卫视[itvlist]
+#EXTINF:-1 tvg-name="少儿卫视" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/少儿卫视.png" group-title="05 卫视" response-time="54ms",少儿卫视[itvlist]
 http://120.198.95.220:9901/tsfile/live/1032_1.m3u8?key=txiptv&playlive=1&down=1
 #EXTINF:-1 tvg-name="山东卫视" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/山东卫视4K.png" http-user-agent="aliplayer" group-title="05 卫视",山东卫视4K[suxuang]
 http://101.35.240.114:88/live.php?id=山东卫视4K
@@ -1639,8 +1653,8 @@ http://120.76.248.139/live/bfgd/4200000117.m3u8
 http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=FifastbLive&Contentid=1000000005000266008&livemode=1&stbId=yu&mode=1&$4M
 #EXTINF:-1 tvg-id="新疆卫视" tvg-name="新疆卫视" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/新疆卫视.png" http-user-agent="AptvPlayer-UA" group-title="05 卫视",新疆卫视（备用）[suxuang]
 http://101.35.240.114:88/live.php?id=新疆卫视
-#EXTINF:-1 tvg-name="旅游卫视" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/旅游卫视.png" group-title="05 卫视" response-time="32ms",旅游卫视[itvlist]
-http://112.123.243.37:50085/tsfile/live/0138_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 tvg-name="旅游卫视" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/旅游卫视.png" group-title="05 卫视" response-time="59ms",旅游卫视[itvlist]
+http://36.136.38.87:9901/tsfile/live/0114_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="江苏卫视" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/江苏卫视4K.png" http-user-agent="aliplayer" group-title="05 卫视",江苏卫视4K[suxuang]
 http://8.138.7.223/tv/jsws4k.php
 #EXTINF:-1 tvg-id="江苏卫视4K" tvg-name="江苏卫视" http-user-agent="aliplayer" http-referer="http://live.jstv.com/" group-title="05 卫视",江苏卫视4K（备用）[APTV]
@@ -1675,8 +1689,6 @@ http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jb
 http://qjrhc.jydjd.top:2911/udp/224.1.100.24:11111
 #EXTINF:-1 tvg-id="甘肃卫视" tvg-name="甘肃卫视" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/甘肃卫视.png" group-title="05 卫视",甘肃卫视（备用）[suxuang]
 http://148.135.93.213/live.php?id=甘肃卫视
-#EXTINF:-1 tvg-name="福建东南卫视" tvg-logo="https://gitee.com/mytv-android/myTVlogo/raw/main/img/福建东南卫视.png" group-title="05 卫视" response-time="49ms",福建东南卫视[itvlist]
-http://218.13.170.98:9901/tsfile/live/1015_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="海峡卫视" tvg-name="福建海峡卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/福建海峡卫视.png" group-title="05 卫视",福建海峡卫视[lilei6900s]
 http://ip1.xiaomidadi.cn:8004/pull/Jz1noGIw0vdIts18/hls.m3u8
 #EXTINF:-1 tvg-id="苏州4K" tvg-name="苏州4K" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/苏州4K.png" group-title="05 卫视",苏州4K（备用）[suxuang]
