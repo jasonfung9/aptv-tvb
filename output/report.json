@@ -1,9 +1,9 @@
 {
-  "input_total": 8404,
+  "input_total": 8455,
   "bad_url_removed": 1217,
-  "after_url_dedup": 6788,
-  "output_total": 5502,
-  "slim_total": 637,
+  "after_url_dedup": 6843,
+  "output_total": 5556,
+  "slim_total": 643,
   "tvb_count": 63,
   "tvb_channels": [
     "华丽翡翠台[Juli]",
@@ -70,7 +70,7 @@
     "TVB金曲[裤佬]",
     "無綫新聞台「Relay」[YanG]"
   ],
-  "sports_count": 58,
+  "sports_count": 61,
   "sports_channels": [
     "广东体育[Juli]",
     "广东体育（备用）[suxuang]",
@@ -92,9 +92,12 @@
     "12-26 06:00 NBA 湖人 vs 76人 (104-126) - 超清中文1[裤佬]",
     "12-26 06:00 NBA 湖人 vs 76人 (104-126) - 超清外语1[裤佬]",
     "12-26 06:00 NBA 湖人 vs 76人 (104-126) - 高清回放1[裤佬]",
-    "NBA 雷霆 vs 森林狼 - 原声1[裤佬]",
-    "NBA 雷霆 vs 森林狼 - 直播1[裤佬]",
-    "NBA 雷霆 vs 森林狼 - 高清1[裤佬]",
+    "12-26 09:00 NBA 森林狼 vs 雷霆 (107-114) - 超清中文1[裤佬]",
+    "12-26 09:00 NBA 森林狼 vs 雷霆 (107-114) - 超清外语1[裤佬]",
+    "12-26 09:00 NBA 森林狼 vs 雷霆 (107-114) - 高清回放1[裤佬]",
+    "12-26 11:30 NBA 勇士 vs 掘金 (108-116) - 超清中文1[裤佬]",
+    "12-26 11:30 NBA 勇士 vs 掘金 (108-116) - 超清外语1[裤佬]",
+    "12-26 11:30 NBA 勇士 vs 掘金 (108-116) - 高清回放1[裤佬]",
     "12-26 00:00 土篮超 巴赫斯塞希尔科勒吉 vs 特拉布宗体育 (101-79) - 高清回放1[裤佬]",
     "BRTV体育休闲[suxuang]",
     "ELEVEN体育1[suxuang]",
@@ -134,7 +137,7 @@
   "per_source": {
     "Juli (https://cdn.qd.je/live.m3u)": 105,
     "suxuang (https://bit.ly/suxuang-v4)": 1212,
-    "裤佬 (https://iptv.445569.xyz/live.m3u)": 2106,
+    "裤佬 (https://iptv.445569.xyz/live.m3u)": 2157,
     "lilei6900s (https://cdn.jsdelivr.net/gh/lilei6900s/iptv@main/iptv.m3u)": 592,
     "weizhi (https://gh-proxy.com/https://raw.githubusercontent.com/tmxk2021/CF-IPTV/refs/heads/main/mytv.m3u)": 1282,
     "APTV (https://bit.ly/iptv-aptv)": 121,
