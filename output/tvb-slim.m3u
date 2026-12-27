@@ -147,42 +147,48 @@ http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221
 http://cdn5.163189.xyz/163189/cctv5p
 #EXTINF:-1 tvg-name="CCTV5+" group-title="02 体育",CCTV5+（备用）[Juli]
 http://cdn5.163189.xyz/163189/cctv5p-2
-#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/basketball/team/ac18ecfecac3af349477383866cf8ef5.png" group-title="02 体育",12-27 02:00 NBA 奇才 vs 开拓者 (123-113) - 超清中文1[裤佬]
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/52cdf9a35001834833907556056/playlist_eof.m3u8?t=6b30aac9&us=1470d1a1ea&sign=cf1b18cd0eeb93542dc6f0a16935fd58
-#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/basketball/team/ac18ecfecac3af349477383866cf8ef5.png" group-title="02 体育",12-27 02:00 NBA 奇才 vs 开拓者 (123-113) - 超清外语1[裤佬]
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/dc4ee6c15001834833950862380/playlist_eof.m3u8?t=6b30aac9&us=1470d1a1ea&sign=64571feecf7e4e71506b451826988ebb
-#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/basketball/team/ac18ecfecac3af349477383866cf8ef5.png" group-title="02 体育",12-27 02:00 NBA 奇才 vs 开拓者 (123-113) - 高清回放1[裤佬]
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/473fe53f5001834833829128342/playlist_eof.m3u8?t=6b30aac9&us=1470d1a1ea&sign=dc8b92b8d36cf7f76c2e21556f576392
 #EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/basketball/team/4e67b14905a05af9e1bd04406bf8690f.png" group-title="02 体育",12-27 04:30 NBA 老鹰 vs 黄蜂 (107-111) - 超清中文1[裤佬]
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/fcfedba95001834833971643487/playlist_eof.m3u8?t=6b30aa9a&us=cf76ea55b2&sign=bbca1ba03d2b5a8686b2d2ba2c24081d
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/fcfedba95001834833971643487/playlist_eof.m3u8?t=6b313436&us=2d978e70e2&sign=807d817aeef37146ed8f45ce9cb5a45b
 #EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/basketball/team/4e67b14905a05af9e1bd04406bf8690f.png" group-title="02 体育",12-27 04:30 NBA 老鹰 vs 黄蜂 (107-111) - 超清外语1[裤佬]
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/43a5dddb5001834833917742221/playlist_eof.m3u8?t=6b30aa9a&us=cf76ea55b2&sign=6bdce0293b608a3d9f15303a02553216
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/43a5dddb5001834833917742221/playlist_eof.m3u8?t=6b313436&us=2d978e70e2&sign=4e9dffd0a9465557f86d787bcd4fbec5
 #EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/basketball/team/4e67b14905a05af9e1bd04406bf8690f.png" group-title="02 体育",12-27 04:30 NBA 老鹰 vs 黄蜂 (107-111) - 高清回放1[裤佬]
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/f6f6422c5001834833916786582/playlist_eof.m3u8?t=6b30aa9a&us=cf76ea55b2&sign=30f0a2ec8aa0b530030e0378521eee3c
-#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/basketball/team/42d7b5ec22b2eb411d68f94a04eab742.png" group-title="02 体育",NBA 太阳 vs 独行侠 - 原声5[裤佬]
-https://pul-tenm.gkykp.com/live/hd-en-2-3931886.m3u8?txSecret=b3f5ff801dcdaf20bc5ab39dbd3cc525&txTime=6B31B670
-#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/basketball/team/42d7b5ec22b2eb411d68f94a04eab742.png" group-title="02 体育",NBA 太阳 vs 独行侠 - 直播5[裤佬]
-https://hello.ooo0ooo.top/live/3931886.m3u8
-#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/basketball/team/42d7b5ec22b2eb411d68f94a04eab742.png" group-title="02 体育",NBA 太阳 vs 独行侠 - 高清5[裤佬]
-https://hello.ooo0ooo.top/play/3931886.m3u8
-#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/basketball/team/f15ed15d914b6a608e9a396f03c755b0.png" group-title="02 体育",NBA 活塞 vs 公牛 - 原声4[裤佬]
-https://pul-tenm.gkykp.com/live/hd-en-2-3931885.m3u8?txSecret=76dfd4b73ace8c0a9f43e964481e0932&txTime=6B31B670
-#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/basketball/team/f15ed15d914b6a608e9a396f03c755b0.png" group-title="02 体育",NBA 活塞 vs 公牛 - 直播6[裤佬]
-https://hello.ooo0ooo.top/live/3931885.m3u8
-#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/basketball/team/f15ed15d914b6a608e9a396f03c755b0.png" group-title="02 体育",NBA 活塞 vs 公牛 - 高清6[裤佬]
-https://hello.ooo0ooo.top/play/3931885.m3u8
-#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/basketball/team/0dc24d08ef0b5584e0b70f967db64b36.png" group-title="02 体育",NBA 猛龙 vs 魔术 - 原声2[裤佬]
-https://pul-tenm.gkykp.com/live/hd-en-2-3931884.m3u8?txSecret=b59c523fc860914f85331890c9a4ce03&txTime=6B31B670
-#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/basketball/team/0dc24d08ef0b5584e0b70f967db64b36.png" group-title="02 体育",NBA 猛龙 vs 魔术 - 直播1[裤佬]
-https://hello.ooo0ooo.top/live/3931884.m3u8
-#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/basketball/team/0dc24d08ef0b5584e0b70f967db64b36.png" group-title="02 体育",NBA 猛龙 vs 魔术 - 高清1[裤佬]
-https://hello.ooo0ooo.top/play/3931884.m3u8
-#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/basketball/team/4150a647c6e381a69980e98bb86582a5.png" group-title="02 体育",NBA 鹈鹕 vs 篮网 - 原声3[裤佬]
-https://pul-tenm.gkykp.com/live/hd-en-2-3931883.m3u8?txSecret=b0c11d4115767ba178dc8e45a238d49c&txTime=6B31B670
-#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/basketball/team/4150a647c6e381a69980e98bb86582a5.png" group-title="02 体育",NBA 鹈鹕 vs 篮网 - 直播4[裤佬]
-https://hello.ooo0ooo.top/live/3931883.m3u8
-#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/basketball/team/4150a647c6e381a69980e98bb86582a5.png" group-title="02 体育",NBA 鹈鹕 vs 篮网 - 高清4[裤佬]
-https://hello.ooo0ooo.top/play/3931883.m3u8
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/f6f6422c5001834833916786582/playlist_eof.m3u8?t=6b313436&us=2d978e70e2&sign=91b8b3c0472fcb19877c8c5b8fa77873
+#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/basketball/team/8c88df221129169246c5b8a82955fa34.png" group-title="02 体育",12-27 06:00 NBA 爵士 vs 步行者 (114-118) - 超清中文1[裤佬]
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/d1e1ac0a5001834833936897233/playlist_eof.m3u8?t=6b3134eb&us=121bb2199e&sign=2c6ecdcb3158a9eaffe32622eecd7232
+#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/basketball/team/8c88df221129169246c5b8a82955fa34.png" group-title="02 体育",12-27 06:00 NBA 爵士 vs 步行者 (114-118) - 超清外语1[裤佬]
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/f3e344cb5001834833971278584/playlist_eof.m3u8?t=6b3134eb&us=121bb2199e&sign=79253b33bbbf7da80a725903d08a1ca6
+#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/basketball/team/8c88df221129169246c5b8a82955fa34.png" group-title="02 体育",12-27 06:00 NBA 爵士 vs 步行者 (114-118) - 高清回放1[裤佬]
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/8f4000465001834833925489405/playlist_eof.m3u8?t=6b3134eb&us=121bb2199e&sign=283fef25cc95bcc5d22ae72ca92e8d6d
+#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/basketball/team/4150a647c6e381a69980e98bb86582a5.png" group-title="02 体育",12-27 07:00 NBA 篮网 vs 鹈鹕 (113-110) - 超清中文1[裤佬]
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/1f7a7f785001834833808030094/playlist_eof.m3u8?t=6b313436&us=2d978e70e2&sign=070bc227fb7c6cf2cda12d8c35435055
+#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/basketball/team/4150a647c6e381a69980e98bb86582a5.png" group-title="02 体育",12-27 07:00 NBA 篮网 vs 鹈鹕 (113-110) - 超清外语1[裤佬]
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/475f5be55001834833931453767/playlist_eof.m3u8?t=6b313436&us=2d978e70e2&sign=4ea1b5659d9e05e097d784a0338ecdb1
+#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/basketball/team/4150a647c6e381a69980e98bb86582a5.png" group-title="02 体育",12-27 07:00 NBA 篮网 vs 鹈鹕 (113-110) - 高清回放1[裤佬]
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/a5be49245001834833803356199/playlist_eof.m3u8?t=6b313436&us=2d978e70e2&sign=8045e19299dabddc705e19e3d02a1404
+#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/basketball/team/0dc24d08ef0b5584e0b70f967db64b36.png" group-title="02 体育",12-27 08:00 NBA 魔术 vs 猛龙 (94-84) - 超清中文1[裤佬]
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/e73369895001834833981582727/playlist_eof.m3u8?t=6b313436&us=2d978e70e2&sign=387e1d2912cbc56e0f6bb7e47e56dca6
+#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/basketball/team/0dc24d08ef0b5584e0b70f967db64b36.png" group-title="02 体育",12-27 08:00 NBA 魔术 vs 猛龙 (94-84) - 超清外语1[裤佬]
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/4593810a5001834833853487591/playlist_eof.m3u8?t=6b313436&us=2d978e70e2&sign=afc2a471f348ec77d7919480fb231eaf
+#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/basketball/team/0dc24d08ef0b5584e0b70f967db64b36.png" group-title="02 体育",12-27 08:00 NBA 魔术 vs 猛龙 (94-84) - 高清回放1[裤佬]
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/f0425c495001834833940890991/playlist_eof.m3u8?t=6b313436&us=2d978e70e2&sign=1c580933f4533bc2bafa3982096eaab1
+#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/basketball/team/f15ed15d914b6a608e9a396f03c755b0.png" group-title="02 体育",12-27 09:00 NBA 公牛 vs 活塞 (106-115) - 超清中文1[裤佬]
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/362f4fab5001834833941588358/playlist_eof.m3u8?t=6b3134bd&us=1a50a08a59&sign=e9c375cd144d0cfff72f02294e23d59a
+#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/basketball/team/f15ed15d914b6a608e9a396f03c755b0.png" group-title="02 体育",12-27 09:00 NBA 公牛 vs 活塞 (106-115) - 超清外语1[裤佬]
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/b4de4e945001834833987559278/playlist_eof.m3u8?t=6b3134bd&us=1a50a08a59&sign=0795b34a50f1c7d309cc2d02c8624396
+#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/basketball/team/f15ed15d914b6a608e9a396f03c755b0.png" group-title="02 体育",12-27 09:00 NBA 公牛 vs 活塞 (106-115) - 高清回放1[裤佬]
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/d90c60ed5001834833943929269/playlist_eof.m3u8?t=6b3134bd&us=1a50a08a59&sign=fd29107df71d6f66f2f9734cf71590cd
+#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/basketball/team/42d7b5ec22b2eb411d68f94a04eab742.png" group-title="02 体育",12-27 09:00 NBA 独行侠 vs 太阳 (117-109) - 超清中文1[裤佬]
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/1ed89ae95001834833937891183/playlist_eof.m3u8?t=6b313410&us=9b6ef47963&sign=52404c848b82b96f7dc6441ff4ecba41
+#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/basketball/team/42d7b5ec22b2eb411d68f94a04eab742.png" group-title="02 体育",12-27 09:00 NBA 独行侠 vs 太阳 (117-109) - 超清外语1[裤佬]
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/ae50c8285001834833994028196/playlist_eof.m3u8?t=6b313410&us=9b6ef47963&sign=9534263ec6a2722291064eaa6e823b97
+#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/basketball/team/42d7b5ec22b2eb411d68f94a04eab742.png" group-title="02 体育",12-27 09:00 NBA 独行侠 vs 太阳 (117-109) - 高清回放1[裤佬]
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/b929ce1d5001834833987701500/playlist_eof.m3u8?t=6b313410&us=9b6ef47963&sign=f512395ae02b039afb3109654131dfe7
+#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/basketball/team/848b21021b2a1db7bde95ea52a1e021b.png" group-title="02 体育",12-27 11:30 NBA 快船 vs 灰熊 (100-122) - 超清中文1[裤佬]
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/d75d4c1c5001834833950624370/playlist_eof.m3u8?t=6b313436&us=2d978e70e2&sign=fee7b05873b2b3998d69c84c4b5d19c5
+#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/basketball/team/848b21021b2a1db7bde95ea52a1e021b.png" group-title="02 体育",12-27 11:30 NBA 快船 vs 灰熊 (100-122) - 超清外语1[裤佬]
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/782b5bb65001834833952901004/playlist_eof.m3u8?t=6b313436&us=2d978e70e2&sign=46c8af53beee589840646440060bf95f
+#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/basketball/team/848b21021b2a1db7bde95ea52a1e021b.png" group-title="02 体育",12-27 11:30 NBA 快船 vs 灰熊 (100-122) - 高清回放1[裤佬]
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/0182ef7d5001834834003195747/playlist_eof.m3u8?t=6b313436&us=2d978e70e2&sign=0d9aaea85ff2b4d0ad51d106d54fce9e
 #EXTINF:-1 tvg-id="BRTV体育休闲" tvg-name="北京体育休闲" tvg-logo="https://live.fanmingming.cn/tv/北京体育休闲.png" group-title="02 体育",BRTV体育休闲[suxuang]
 http://smjdenny.eu.org:35455/bptv/10000100000000050000000003870779.m3u8
 #EXTINF:-1 tvg-name="ELEVEN体育1" tvg-logo="https://gitee.com/suxuang/TVlogo/raw/main/img/ELTA4.png" group-title="02 体育",ELEVEN体育1[suxuang]
@@ -207,7 +213,7 @@ https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-a
 https://amg19223-amg19223c2-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c2-amgplt0351/playlist.m3u8
 #EXTINF:-1 tvg-id="爱体育" tvg-name="爱体育" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/IHOT爱体育.png" group-title="02 体育",iHOT 爱体育[suxuang]
 http://111.22.153.159:35455/itv/2000000004000000060.m3u8?cdn=hnbblive
-#EXTINF:-1 tvg-logo="https://live-cover.msstatic.com/huyalive/1199660762435-1199660762435-5862144387785424896-2399321648326-10057-A-0-1-imgplus/20261227090834.jpg" group-title="02 体育",云端体育 - 虎牙直播[裤佬]
+#EXTINF:-1 tvg-logo="https://live-cover.msstatic.com/huyalive/1199660762435-1199660762435-5862144387785424896-2399321648326-10057-A-0-1-imgplus/20261227185433.jpg" group-title="02 体育",云端体育 - 虎牙直播[裤佬]
 https://bhytv.pages.dev/huya/31189969
 #EXTINF:-1 tvg-name="五星体育" group-title="02 体育",五星体育[Juli]
 http://cdn5.163189.xyz/163189/wxty
@@ -251,6 +257,8 @@ https://p2hs.vzan.com/slowlive/899255696274582649/live.m3u8
 http://gxlive.snrtv.com/sx7-SD.m3u8
 #EXTINF:-1 tvg-id="陕西体育休闲" tvg-name="陕西体育休闲" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/fanmingming/live/main/tv/陕西体育休闲.png" group-title="02 体育",陕西体育休闲[lilei6900s]
 https://iptv.catvod.com/live.php?id=%E9%99%95%E8%A5%BF%E4%BD%93%E8%82%B2%E4%BC%91%E9%97%B2%E9%A2%91%E9%81%93&line=1
+#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/basketball/team/1ffaffb3d06bd77e8ced734571675f17.png" group-title="03 港澳台",12-27 14:05 日篮B1 三河海马 vs 三远新凤凰 (77-64) - 高清回放1[裤佬]
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/d125b6605001834834026876352/playlist_eof.m3u8?t=6b313439&us=43b58837f3&sign=c089b53c49a56ad57bc95cf92f6686ad
 #EXTINF:-1 tvg-id="AM864" tvg-name="AM864" tvg-logo="https://iptv.yang-1989.xyz/logo/AM864.webp" group-title="03 港澳台",AM864「電台」[YanG]
 https://iptv.yang-1989.xyz/hk/wt67fn.m3u8
 #EXTINF:-1 tvg-name="AMC电影" tvg-logo="https://gitee.com/suxuang/TVlogo/raw/main/img/AMCMovies.png" group-title="03 港澳台",AMC电影台[suxuang]
@@ -663,6 +671,8 @@ https://play-sh-qudao.quklive.com/live/1793853943346050.m3u8?token=c895f7ab6f3ea
 https://cdn.qd.je/163189/amlh
 #EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/%E6%BE%B3%E9%97%A8%E8%B5%84%E8%AE%AF.png" group-title="03 港澳台",澳门资讯[裤佬]
 https://globallive.tdm.com.mo/ch5/info_ch5.live/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://p22.a.yximgs.com/uhead/AB/2026/04/27/18/BMjAyNjA0MjcxODM3MDVfMTQwOTU5NzgwXzJfaGQ0NjlfMjE3_s.jpg" group-title="03 港澳台",火凤凰 - 快手直播[裤佬]
+https://tx-origin.pull.yximgs.com/gifshow/T-o6HysQQ98_ShowAvcHdL0.flv?txSecret=f9622cadee36425061e577d84d234860&txTime=6b324035&stat=i4aoOmdOyoCNSqd4aRJrPH%2B3TMbDQgdEB7jchQLDr%2BLTVajO6hCi7WUqQIc56bwb&tsc=origin&oidc=watchmen&sidc=201165&no_script=1&ss=s23&tfc_buyer=0
 #EXTINF:-1 tvg-name="爱奇艺" tvg-logo="https://live.fanmingming.cn/tv/爱奇艺.png" group-title="03 港澳台",爱奇艺（备用）[suxuang]
 http://php.jdshipin.com/smt.php?id=Qiyi
 #EXTINF:-1 tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/特种兵之火凤凰.png" group-title="03 港澳台",特种兵之火凤凰[suxuang]
