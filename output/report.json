@@ -1,8 +1,8 @@
 {
-  "input_total": 6341,
+  "input_total": 6340,
   "bad_url_removed": 1219,
-  "after_url_dedup": 4820,
-  "output_total": 3985,
+  "after_url_dedup": 4819,
+  "output_total": 3984,
   "slim_total": 511,
   "tvb_count": 46,
   "tvb_channels": [
@@ -93,7 +93,7 @@
     "Juli (https://cdn.qd.je/live.m3u)": 105,
     "suxuang (https://bit.ly/suxuang-v4)": 1212,
     "裤佬 (https://iptv.445569.xyz/live.m3u)": 0,
-    "lilei6900s (https://cdn.jsdelivr.net/gh/lilei6900s/iptv@main/iptv.m3u)": 615,
+    "lilei6900s (https://cdn.jsdelivr.net/gh/lilei6900s/iptv@main/iptv.m3u)": 614,
     "weizhi (https://gh-proxy.com/https://raw.githubusercontent.com/tmxk2021/CF-IPTV/refs/heads/main/mytv.m3u)": 1282,
     "APTV (https://bit.ly/iptv-aptv)": 121,
     "YanG (https://iptv.yang-1989.xyz/playlist.m3u)": 149,
